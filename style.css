@@ -1,0 +1,41 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c55901e3;
+    color: white;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    display: flex;
+    background-color: #1c1c1c;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px rgba(238, 255, 2, 0.6);
+    max-width: 900px;
+}
+
+.character-img {
+    width: 350px;
+    height: auto;
+    object-fit: cover;
+}
+
+.info {
+    padding: 20px;
+}
+
+h1 {
+    margin-top: 0;
+    color: #da4500;
+}
+
+h3 {
+    font-weight: normal;
+    color: #cccccc;
+}
